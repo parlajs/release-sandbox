@@ -22,9 +22,6 @@ defaults:
 jobs:
   release:
     name: Release
-    # Off until the release helper app and the `release-npm` environment are set up.
-    if: ${{ vars.RELEASE_HELPER_APP_ID != '' }}
-
     environment: release-npm
 
     runs-on: ubuntu-26.04
