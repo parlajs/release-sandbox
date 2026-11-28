@@ -1,6 +1,6 @@
 {
   "name": "@parlajs/release-probe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Test package for Parla's release flow. Do not depend on it.",
   "homepage": "https://github.com/parlajs/release-sandbox",
   "license": "MIT",
