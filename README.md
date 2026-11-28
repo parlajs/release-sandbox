@@ -7,4 +7,5 @@ It publishes [`@parlajs/release-probe`](https://www.npmjs.com/package/@parlajs/r
    and `git push origin --tags`.
 2. On npm, add a trusted publisher for `release.yml`, environment `release-npm`, stage only.
 3. Add a changeset and merge the release PR: the push stages the version, with no tags.
-4. Approve it on npm, then run the Release workflow by hand: it tags the version and creates its GitHub release.
+4. Approve it on npm, then run the Release workflow by hand: `changeset git-tag` tags the current versions and the action
+   creates their GitHub releases. Run it only once every staged version is approved.

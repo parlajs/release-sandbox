@@ -68,7 +68,7 @@ jobs:
           commit-message: 'chore: release'
           pr-title: 'chore: release'
           pr-base-branch: main
-          publish-script: ${{ github.event_name == 'workflow_dispatch' && 'pnpm release' || 'pnpm release:stage' }}
+          publish-script: ${{ github.event_name == 'workflow_dispatch' && 'pnpm release:tag' || 'pnpm release:stage' }}
 
   # Its own job, so a comment that fails is a red job to re-run rather than an error swallowed
   # inside a green release: the packages are already on npm by the time it runs.

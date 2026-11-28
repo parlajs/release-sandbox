@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "release": "changeset publish",
-    "release:stage": "changeset publish --no-git-tag"
+    "release:stage": "changeset publish --no-git-tag",
+    "release:tag": "changeset git-tag"
   },
   "devDependencies": {
     "@changesets/changelog-github": "1.0.1",
