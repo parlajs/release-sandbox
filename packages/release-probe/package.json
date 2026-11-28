@@ -1,0 +1,20 @@
+{
+  "name": "@parlajs/release-probe",
+  "version": "0.0.0",
+  "description": "Test package for Parla's release flow. Do not depend on it.",
+  "homepage": "https://github.com/parlajs/release-sandbox",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/parlajs/release-sandbox.git",
+    "directory": "packages/release-probe"
+  },
+  "files": [
+    "index.js"
+  ],
+  "type": "module",
+  "exports": "./index.js",
+  "publishConfig": {
+    "access": "public"
+  }
+}

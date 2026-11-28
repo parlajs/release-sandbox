@@ -1,0 +1,14 @@
+{
+  "name": "@parlajs/release-sandbox",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "release": "changeset publish",
+    "release:stage": "changeset publish --no-git-tag"
+  },
+  "devDependencies": {
+    "@changesets/changelog-github": "1.0.1",
+    "@changesets/cli": "3.1.0"
+  },
+  "packageManager": "pnpm@12.23.0"
+}
