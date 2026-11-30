@@ -4,8 +4,7 @@
   "type": "module",
   "scripts": {
     "release": "changeset publish",
-    "release:stage": "changeset publish --no-git-tag",
-    "release:tag": "node scripts/check-published.js && changeset git-tag"
+    "release:tag": "node scripts/check-published.ts && changeset git-tag"
   },
   "devDependencies": {
     "@changesets/changelog-github": "1.0.1",
