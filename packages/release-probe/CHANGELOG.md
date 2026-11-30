@@ -1,5 +1,11 @@
 # @parlajs/release-probe
 
+## 0.1.3
+
+### Patch Changes
+
+- [#6](https://github.com/parlajs/release-sandbox/pull/6) [`c1b1dba`](https://github.com/parlajs/release-sandbox/commit/c1b1dba0284d23bcaa0018393b2b2b31a0b3e03d) - fix: probe a release set up by setup-node-and-pnpm 4.1.0
+
 ## 0.1.2
 
 ### Patch Changes
