@@ -1,5 +1,11 @@
 # @parlajs/release-probe
 
+## 0.1.2
+
+### Patch Changes
+
+- [#4](https://github.com/parlajs/release-sandbox/pull/4) [`bb2fbb5`](https://github.com/parlajs/release-sandbox/commit/bb2fbb53300e3476ddf20a5da3ee6218f9d67f49) - fix: probe a release staged from tarballs, with no registry set up
+
 ## 0.1.1
 
 ### Patch Changes
