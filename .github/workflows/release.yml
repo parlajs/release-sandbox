@@ -54,8 +54,6 @@ jobs:
         id: pack
         if: ${{ steps.mode.outputs.mode == 'publish' }}
         uses: changesets/action/pack@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
-        with:
-          publish-plan-artifact-id: ${{ steps.mode.outputs.publish-plan-artifact-id }}
         env:
           pnpm_config_ignore_scripts: 'true' # packing in parallel, each `prepack` would rebuild what another reads
 
